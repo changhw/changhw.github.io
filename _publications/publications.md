@@ -21,7 +21,8 @@ author_profile: true
 
 
 ### 🤝 *Co-Authored Publications*
-9. HX Zhang, **HW Zhang\***, ZW Ma\*, JX Huang, and W Zhang. *Stabilization and re-excitation of sawtooth oscillations due to energetic particles in tokamaks.* [*Nucl. Fusion*, **66**, 032001 (2026)](https://doi.org/10.1088/1741-4326/ae3ea8).
+* See [ORCID Profile](https://orcid.org/0000-0003-1342-5756) for the full publication list.
+<!-- 9. HX Zhang, **HW Zhang\***, ZW Ma\*, JX Huang, and W Zhang. *Stabilization and re-excitation of sawtooth oscillations due to energetic particles in tokamaks.* [*Nucl. Fusion*, **66**, 032001 (2026)](https://doi.org/10.1088/1741-4326/ae3ea8).
 10. M. Hoelzl, N. Schwarz, G.T.A. Huijsmans, F.J. Artola, D. Hu, G. Su, E. Nardon, N. Isernia, P. Rac, A. Cathey, M. Kong, K. Aleynikova, F. Antlitz, T. Atane, S. Bakes, V. Bandaru, M. Becoulet, H. Bergstroem, A. Bhole, D. Bonfiglio, M. Calcagno, J. Carpenter, E. Carra, F. Cipolletta, E. Crovini, V. Dwarka, L. Edes, E. Emanuelli, Y. Feng, A. Fil, L.V. Greco, I. Holod, S. Hu, C. Jiang, T. Kant, S.K. Kim, S. Kocbay, S. Korving, A. Kryzhanovskyy, V. Langone, S.J. Lee, Y-C. Liang, Z. Liang, S-J. Liu, Y.L. Liu, Z.X. Lu, D. Maris, D. Mendonca, V. Mitterauer, K. Munechika, N. Nikulsin, B. Nkonga, H. Nystroem, K. Obrejan, S.J.P. Pamela, J. Puchmayr, L. Puel, M. Quantrill, R. Ramasamy, C. Rogge, G. Rubinacci, L. Singh, C. Sommariva, R. Sparago, Y. Sun, M. Szucs, W. Tang, F. Vannini, O. Varley, S. Ventre, F. Villone, E. Waagaard, C. Wang, L. Wang, F. Wouters and **H. Zhang**. *Advances in 3D transient plasma dynamics and control through MHD and hybrid fluid-kinetic simulations with JOREK.* [*Nucl. Fusion*, **66**, 116006 (2026)](https://doi.org/10.1088/1741-4326/ae6790).
 10. FN Antlitz, X Wang, M Hölzl, GTA Huijsmans, **HW Zhang**, J Puchmayr, Ph Lauber, T Hayward-Schneider, BF McMillan, A Mishchenko, E Poli, ZX Lu, JOREK team. *Comparison of MHD and gyrokinetic simulations of linear instabilities at the q= 1 surface.* [*Phys. Plasmas*, **33**, 042101 (2026)](https://doi.org/10.1063/5.0306888).
 11. S Liu\*, T Liu, H Bergström, **HW Zhang**, M Hoelzl, and JOREK Team. *Hybrid fluid–kinetic simulations of resistive instabilities in runaway electron beams.* [*J. Plasma Phys.*, **92**, E3 (2026)](https://doi.org/10.1017/S0022377825101025).
@@ -46,18 +47,17 @@ author_profile: true
 30. W Zhang, ZW Ma, **HW Zhang**, J Zhu. *Dynamic evolution of resistive kink mode with electron diamagnetic drift in tokamaks.* [*Phys. Plasmas*, **26**, 042514 (2019)](https://doi.org/10.1063/1.5090226).
 31. D. J. Hartley, F. G. Kondev, R. Orford, J. A. Clark, G. Savard, A. D. Ayangeakaa, S. Bottoni, F. Buchinger, M. T. Burkey, M. P. Carpenter, P. Copp, D. A. Gorelov, K. Hicks, C. R. Hoffman, C. Hu, R. V. F. Janssens, J. W. Klimes, T. Lauritsen, J. Sethi, D. Seweryniak, K. S. Sharma, **H. Zhang**, S. Zhu, Y. Zhu. *Masses and β-decay spectroscopy of neutron-rich odd-odd 160, 162 Eu nuclei: Evidence for a subshell gap with large deformation at N = 98.* [*Phys. Rev. Lett.*, **120**, 182502 (2018)](https://doi.org/10.1103/PhysRevLett.120.182502).
 32. ZW Ma, T Chen, **HW Zhang**, MY Yu. *Effective resistivity in collisionless magnetic reconnection.* [*Sci. Rep.*, **8**, 10521 (2018)](https://doi.org/10.1038/s41598-018-28851-7).
-33. LN Wu, ZW Ma, **HW Zhang**. *Shock formation and structure in magnetic reconnection with a streaming flow.* [*Sci. Rep.*, **7**, 8714 (2017)](https://doi.org/10.1038/s41598-017-08836-8).
-<!-- *(See [ORCID Profile](https://orcid.org/0000-0003-1342-5756) for the full publication list.)* -->
+33. LN Wu, ZW Ma, **HW Zhang**. *Shock formation and structure in magnetic reconnection with a streaming flow.* [*Sci. Rep.*, **7**, 8714 (2017)](https://doi.org/10.1038/s41598-017-08836-8). -->
 
-### 🎤 *Other Works and Conference Contributions*
-34. **HW Zhang**, M Hölzl, I Krebs, A Burckhart, A Bock, S Günter, V Igochine, K Lackner, R Ramasamy, H Zohm, JOREK Team, ASDEX Upgrade Team. *Progress on nonlinear MHD modeling of flux pumping and hybrid scenario for ASDEX Upgrade plasmas.* *IAEA FEC 2025* ([Poster \#2705](https://conferences.iaea.org/event/392/contributions/36018/)), [Conference Paper](https://conferences.iaea.org/event/392/papers/36018/files/13492-IAEA_FEC_2025_Manuscript.pdf).
+<!-- ### 🎤 *Other Works and Conference Contributions* -->
+<!-- 34. **HW Zhang**, M Hölzl, I Krebs, A Burckhart, A Bock, S Günter, V Igochine, K Lackner, R Ramasamy, H Zohm, JOREK Team, ASDEX Upgrade Team. *Progress on nonlinear MHD modeling of flux pumping and hybrid scenario for ASDEX Upgrade plasmas.* *IAEA FEC 2025* ([Poster \#2705](https://conferences.iaea.org/event/392/contributions/36018/)), [Conference Paper](https://conferences.iaea.org/event/392/papers/36018/files/13492-IAEA_FEC_2025_Manuscript.pdf).
 35. **HW Zhang**, M Hölzl, I Krebs, A Burckhart, A Bock, S Günter, V Igochine, K Lackner, R Ramasamy, H Zohm, F Stefanelli, E Fable, JOREK Team, ASDEX Upgrade Team. *3D non-linear MHD simulations of the flux pumping dynamo for sawtooth control at realistic experimental parameters.* *51st EPS Conference on Plasma Physics* (Invited Oral, 2025).
 36. HX Zhang, **HW Zhang** (presenter), ZW Ma. *Stabilization and re-excitation of sawtooth oscillations due to energetic particles.* *18th Technical Meeting on Energetic Particles in Magnetic Confinement Systems (TMEP 2025)* (Oral, 2025).
 37. **HW Zhang**, M Hölzl, I Krebs, A Burckhart, A Bock, S Günter, V Igochine, K Lackner, Q Yu, H Zohm, and the JOREK team. *Full MHD modeling of flux pumping in ASDEX Upgrade using JOREK code.* *8th Asia-Pacific Conference on Plasma Physics* (Oral, 2024).
 38. **张豪伟**，马志为，祝佳，王胜，张威。*托卡马克等离子体中磁流体和高能量粒子相互作用的数值模拟研究。* *中国物理学会2023年秋季学术会议* (邀请报告，2023).
 39. 张晗潇，**张豪伟**，张威，马志为。*CLT/CLT-K：托卡马克聚变装置中磁流体–动理学混合模拟的并行效率分析。* *第十八届CCF全国高性能计算学术年会* (CCF HPC China 2022 大会优秀论文).
 40. **张豪伟**，祝佳，马志为。*CLT-K关于快粒子与撕裂模及环阿尔芬本征模相互作用的模拟研究。* *第九届磁约束聚变理论与模拟会议* (大会报告, 2021).
-41. **张豪伟**，马志为，王胜，张威，孙有文，杨旭。*CLT代码升级及其对EAST托卡马克中共振磁扰动的模拟研究。* *第七届磁约束聚变理论与模拟会议* (邀请报告, 2019).
+41. **张豪伟**，马志为，王胜，张威，孙有文，杨旭。*CLT代码升级及其对EAST托卡马克中共振磁扰动的模拟研究。* *第七届磁约束聚变理论与模拟会议* (邀请报告, 2019). -->
 
 ### 📜 *PhD Thesis*
 42. **HW Zhang** (Advisor: Zhiwei Ma). *Nonlinear simulation study of energetic particle physics in Tokamaks (托卡马克中高能量粒子物理的非线性数值模拟研究).* [*PhD Thesis, Zhejiang University*](http://changhw.github.io/files/PlasmaThesisOneSide.pdf), 2022.
