@@ -8,7 +8,7 @@ author_profile: true
 
 
 ## 📚 **Publications**
-**[ORCID: 0000-0003-1342-5756](https://orcid.org/0000-0003-1342-5756)**
+<!-- **[ORCID: 0000-0003-1342-5756](https://orcid.org/0000-0003-1342-5756)** -->
 ### 🥇 *First-Author Publications*
 1. **HW Zhang\***, M Hoelzl, I Krebs, A Burckhart, A Bock, S Guenter, V Igochine, K Lackner, D Bonfiglio, E Fable, F Stefanelli, R Ramasamy, H Zohm, the JOREK Team, and the ASDEX Upgrade Team. *Flux pumping and bifurcated relaxations of helical core in 3D magnetohydrodynamic modelling of ASDEX Upgrade plasmas.* [*Nucl. Fusion*, **66**, 076027 (2026)](https://doi.org/10.1088/1741-4326/ae7613).
 2. **HW Zhang\***, ZW Ma\*, and T Chen. *Effective resistivity for magnetohydrodynamic simulation of collisionless magnetic reconnection.* [*J. Geophys. Res.: Space Phys.*, **130**, e2025JA034289 (2025)](https://doi.org/10.1029/2025JA034289).
@@ -22,6 +22,7 @@ author_profile: true
 
 ### 🤝 *Co-Authored Publications*
 * See [ORCID Profile](https://orcid.org/0000-0003-1342-5756) for the full publication list.
+
 <!-- 9. HX Zhang, **HW Zhang\***, ZW Ma\*, JX Huang, and W Zhang. *Stabilization and re-excitation of sawtooth oscillations due to energetic particles in tokamaks.* [*Nucl. Fusion*, **66**, 032001 (2026)](https://doi.org/10.1088/1741-4326/ae3ea8).
 10. M. Hoelzl, N. Schwarz, G.T.A. Huijsmans, F.J. Artola, D. Hu, G. Su, E. Nardon, N. Isernia, P. Rac, A. Cathey, M. Kong, K. Aleynikova, F. Antlitz, T. Atane, S. Bakes, V. Bandaru, M. Becoulet, H. Bergstroem, A. Bhole, D. Bonfiglio, M. Calcagno, J. Carpenter, E. Carra, F. Cipolletta, E. Crovini, V. Dwarka, L. Edes, E. Emanuelli, Y. Feng, A. Fil, L.V. Greco, I. Holod, S. Hu, C. Jiang, T. Kant, S.K. Kim, S. Kocbay, S. Korving, A. Kryzhanovskyy, V. Langone, S.J. Lee, Y-C. Liang, Z. Liang, S-J. Liu, Y.L. Liu, Z.X. Lu, D. Maris, D. Mendonca, V. Mitterauer, K. Munechika, N. Nikulsin, B. Nkonga, H. Nystroem, K. Obrejan, S.J.P. Pamela, J. Puchmayr, L. Puel, M. Quantrill, R. Ramasamy, C. Rogge, G. Rubinacci, L. Singh, C. Sommariva, R. Sparago, Y. Sun, M. Szucs, W. Tang, F. Vannini, O. Varley, S. Ventre, F. Villone, E. Waagaard, C. Wang, L. Wang, F. Wouters and **H. Zhang**. *Advances in 3D transient plasma dynamics and control through MHD and hybrid fluid-kinetic simulations with JOREK.* [*Nucl. Fusion*, **66**, 116006 (2026)](https://doi.org/10.1088/1741-4326/ae6790).
 10. FN Antlitz, X Wang, M Hölzl, GTA Huijsmans, **HW Zhang**, J Puchmayr, Ph Lauber, T Hayward-Schneider, BF McMillan, A Mishchenko, E Poli, ZX Lu, JOREK team. *Comparison of MHD and gyrokinetic simulations of linear instabilities at the q= 1 surface.* [*Phys. Plasmas*, **33**, 042101 (2026)](https://doi.org/10.1063/5.0306888).
